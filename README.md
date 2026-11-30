@@ -96,4 +96,4 @@ Rode `flutter doctor` e confira se o Flutter e o Android toolchain aparecem sem 
 
 ## Autor
 
-**[SEU NOME]**, RA [SEU RA]
+SARAH SILVA ALVES, 1203634-1
