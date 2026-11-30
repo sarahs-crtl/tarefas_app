@@ -52,7 +52,7 @@ lib/
 
 | Login / Cadastro | Calendário | Lista de tarefas |
 |:---:|:---:|:---:|
-| ![Login](prints/login.png) | ![Calendário](prints/calendario.png) | ![Tarefas](prints/tarefas.png) |
+| ![Login](prints/login.jpg) | ![Calendário](prints/calendario.jpg) | ![Tarefas](prints/tarefa.jpg) |
 
 ## Instruções para rodar
 
