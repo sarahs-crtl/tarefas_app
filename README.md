@@ -46,6 +46,10 @@ lib/
 │   └── tasks_screen.dart          # Lista e adição de tarefas
 └── widgets/
     └── calendario_custom.dart     # Calendário feito do zero
+prints/
+├── calendario.jpg                 # Print da tela do calendário
+├── login.jpg                      # Print da tela de login
+├── tarefa.jpg                     # Print da tela de tarefa
 ```
 
 ## Prints do projeto
